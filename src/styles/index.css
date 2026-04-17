@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base canvas: soft neutral with green undertone */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply min-h-screen font-sans antialiased text-forest-900 bg-mesh-mint;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Reusable glass panel tokens */
+@layer components {
+  .glass-panel {
+    @apply rounded-2xl border border-white/55 bg-white/35 shadow-glass backdrop-blur-xl backdrop-saturate-150;
+  }
+}
